@@ -1,0 +1,19 @@
+{
+  "name": "minisocial",
+  "version": "1.0.0",
+  "description": "A simple, beginner-friendly mini social media website built with HTML, CSS, JavaScript, Express.js, and SQLite.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "keywords": ["social-media", "express", "sqlite", "nodejs"],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "sqlite3": "^6.0.1"
+  }
+}
